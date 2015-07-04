@@ -18,7 +18,7 @@ Execute: 'docker run -t -i  airdock/XXXX:YYYY' ans the show must go on
 
 ## Airdock Basic
 
-We recommand to you spending little time to read:
+We recommend to you spending little time to read:
 * [Docker Common Project Tree and build](https://github.com/airdock-io/docker-base/wiki/Docker-Project-Tree)
 * [About user in Container](https://github.com/airdock-io/docker-base/wiki/How-Managing-user-in-docker-container) if you do something with docker volume (and you will do...)
 
