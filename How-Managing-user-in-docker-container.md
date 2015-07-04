@@ -82,7 +82,7 @@ But all container cannot have their own 'private' storage on host. A little too 
 
 ### Solution: Use a static standardized map of user
 
-It means that we maintains a [static table](https://github.com/airdock-io/docker-base/blob/master/CommonUserList.md) of user/group per application.
+It means that we maintains a [static table](https://github.com/airdock-io/docker-base/wiki/Common-User-List) of user/group per application.
 And for each image using a dedicated user, we add a little notice which explain:
 
 - how adding specific user on host
@@ -91,7 +91,7 @@ And for each image using a dedicated user, we add a little notice which explain:
 
 So for each image which create a specific user :
 
-- We add an entry in our [Common User List](https://github.com/airdock-io/docker-base/blob/master/CommonUserList.md)
+- We add an entry in our [Common User List](https://github.com/airdock-io/docker-base/wiki/Common-User-List)
 - Add a run directive in dockerfile to force correct uid/gid of container user
 - Add a short notice about user creation and permission in readme.
 
