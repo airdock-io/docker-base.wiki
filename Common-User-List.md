@@ -32,7 +32,7 @@ You can, in your dockerfile use script
 
 ```
 /root/create-user username uid  groupname gid
-``
+```
 
 to create username and groupname with specified id.
 
