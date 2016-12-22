@@ -18,8 +18,8 @@ All of them are ever define in our docker base image.
 | airdock/python          | py:py                          | 4206            | 4206             |
 | airdock/node            | node:node                      | 4207            | 4207             |
 | airdock/*               | docker:docker                  | 4242            | 4242             |
+| airdock/rvm             | ruby:ruby                      | 4208            | 4208             |
 |                         |                                |                 |                  |
-
 
 Our user have their home directory located under "/srv" in order to take advantage of:
 
